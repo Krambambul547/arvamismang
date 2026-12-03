@@ -1,1 +1,2 @@
 # arvamismang
+Lisatud lokaalne muudatus.
